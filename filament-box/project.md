@@ -1,0 +1,4 @@
+#
+
+# License
+This work is licensed under a [Creative Commons (4.0 International License) Attribution—Noncommercial—Share Alike](https://creativecommons.org/licenses/by-nc-sa/4.0/)
